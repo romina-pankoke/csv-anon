@@ -4,6 +4,8 @@ Removes personal-data columns from a CSV file. Each row gets a unique ID that is
 written into **both** the original file and the anonymized copy, so the two can be
 joined back together later (de-anonymization).
 
+hallo
+
 No third-party dependencies; Python 3.9 or newer.
 
 ## Install
