@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+# Never commit real data
+*.csv
+!tests/fixtures/*.csv

@@ -1,0 +1,9 @@
+Timestamp,Speaker,Email,Role,Department,Statement
+00:00:12,Lena Hoffmann,lena.hoffmann@example.org,Moderator,Research,"Welcome everyone, let's start with the project update."
+00:00:45,Jonas Weber,jonas.weber@example.org,Participant,Engineering,The prototype is ready for internal testing.
+00:01:30,Aylin Demir,aylin.demir@example.org,Participant,Marketing,"We need the results before the campaign launch, ideally by Friday."
+00:02:05,Lena Hoffmann,lena.hoffmann@example.org,Moderator,Research,Can we agree on a date for the first user interviews?
+00:02:40,Tobias Schäfer,tobias.schaefer@example.org,Participant,Legal,"Before any interviews, the consent forms must be signed."
+00:03:15,Jonas Weber,jonas.weber@example.org,Participant,Engineering,I can set up the test environment next week.
+00:03:52,Aylin Demir,aylin.demir@example.org,Participant,Marketing,Sounds good to me.
+00:04:20,Lena Hoffmann,lena.hoffmann@example.org,Moderator,Research,"Great, then we'll meet again on Thursday."
